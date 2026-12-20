@@ -13,6 +13,7 @@
 | 🔧 **[Repair Tools &amp; Equipment](https://github.com/TiggerElPro/Repairs#repair-tools--equipment)** — Soldering &amp; disassembly gear | [Nintendo Switch / Lite / 2](https://github.com/TiggerElPro/Repairs#-nintendo-switch--lite--2) · [Controllers &amp; Parts](https://github.com/TiggerElPro/Repairs#-controllers--console-parts) |
 | 📚 **[Resources &amp; Learning Log](https://github.com/TiggerElPro/resources)** — Favorite sites, guides &amp; sources | [Other Consoles &amp; Handhelds](https://github.com/TiggerElPro/Repairs#-other-consoles--handhelds) · [Smartphones](https://github.com/TiggerElPro/Repairs#-smartphones) |
 | 🔬 **[UAB Hardware Labs](https://github.com/TiggerElPro/hardware-labs)** — 20 university electronics subjects | [PC &amp; Hardware](https://github.com/TiggerElPro/Repairs#-pc--hardware) · [Wearables &amp; Other Electronics](https://github.com/TiggerElPro/Repairs#-wearables--other-electronics) |
+| 🛠️ **[Personal Projects](https://github.com/TiggerElPro/personal-projects)** — VU Meter, Raspberry Pi Controller | |
 | ⚡ **[f1-quotes-api](https://github.com/TiggerElPro/f1-quotes-api)** — TypeScript Formula 1 quotes API | |
 | 🛒 **[Wallapop Shop (4.9★)](https://es.wallapop.com/user/letiggerm-98457574)** — 173 buyer reviews | |
 
