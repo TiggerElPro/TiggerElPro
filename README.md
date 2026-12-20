@@ -1,11 +1,17 @@
-<p align="center">
-  <img src="./windows-xp-profile.svg" alt="Jordi Solé Gavaldà — Windows XP Desktop Profile" width="100%" />
-</p>
+<p align="center"><a href="https://github.com/TiggerElPro?tab=repositories"><img src="./assets/xp-hero-left.svg" alt="System Tasks and Details" width="26%" /></a><a href="https://github.com/TiggerElPro/Repairs"><img src="./assets/xp-hero-center.svg" alt="Welcome to TiggerElPro — Repairs Portfolio" width="48%" /></a><a href="https://es.wallapop.com/user/letiggerm-98457574"><img src="./assets/xp-hero-right.svg" alt="Wallapop Shop — 4.9 stars" width="26%" /></a><br /><a href="https://github.com/TiggerElPro?tab=repositories"><img src="./assets/xp-icon-computer.svg" alt="My Computer — All Repositories" width="20%" /></a><a href="https://github.com/TiggerElPro/Repairs"><img src="./assets/xp-icon-repairs.svg" alt="Repairs Folder — 60 Consoles and Gear" width="20%" /></a><a href="https://github.com/TiggerElPro/f1-quotes-api"><img src="./assets/xp-icon-f1.svg" alt="f1-quotes-api — TypeScript API" width="20%" /></a><a href="https://es.wallapop.com/user/letiggerm-98457574"><img src="./assets/xp-icon-wallapop.svg" alt="Wallapop — 4.9 stars" width="20%" /></a><a href="https://github.com/TiggerElPro?tab=stars"><img src="./assets/xp-icon-stars.svg" alt="Favorites — Starred Repositories" width="20%" /></a><br /><a href="#start-menu"><img src="./assets/xp-task-start.svg" alt="Start" width="12%" /></a><a href="https://github.com/TiggerElPro"><img src="./assets/xp-task-home.svg" alt="TiggerElPro" width="16%" /></a><a href="https://github.com/TiggerElPro/Repairs"><img src="./assets/xp-task-repairs.svg" alt="Repairs (60)" width="16%" /></a><a href="https://github.com/TiggerElPro/f1-quotes-api"><img src="./assets/xp-task-f1.svg" alt="f1-quotes-api" width="16%" /></a><a href="https://es.wallapop.com/user/letiggerm-98457574"><img src="./assets/xp-task-spacer.svg" alt="Taskbar" width="26%" /></a><a href="https://github.com/TiggerElPro/Repairs#readme"><img src="./assets/xp-task-tray.svg" alt="System Tray — 5:03 PM" width="14%" /></a></p>
 
-<p align="center">
-  <a href="https://github.com/TiggerElPro/Repairs"><strong>📁 Repairs Portfolio (60)</strong></a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/TiggerElPro/f1-quotes-api"><strong>⚡ f1-quotes-api</strong></a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://es.wallapop.com/user/letiggerm-98457574"><strong>🛒 Wallapop Shop (4.9★)</strong></a>
-</p>
+<a id="start-menu"></a>
+<details>
+<summary><strong>⊞ Start Menu — Programs, Repair Categories &amp; Quick Links</strong></summary>
+
+<br />
+
+| Projects &amp; Links | Repair Categories ([Repairs](https://github.com/TiggerElPro/Repairs)) |
+| :--- | :--- |
+| 📁 **[Repairs Portfolio (60)](https://github.com/TiggerElPro/Repairs)** — Console &amp; electronics repair log | [Nintendo DS (Original / FAT)](https://github.com/TiggerElPro/Repairs#-nintendo-ds-original--fat) · [DS Lite](https://github.com/TiggerElPro/Repairs#-nintendo-ds-lite) |
+| ⚡ **[f1-quotes-api](https://github.com/TiggerElPro/f1-quotes-api)** — TypeScript Formula 1 quotes API | [Nintendo DSi](https://github.com/TiggerElPro/Repairs#-nintendo-dsi) · [DSi XL](https://github.com/TiggerElPro/Repairs#-nintendo-dsi-xl) · [2DS](https://github.com/TiggerElPro/Repairs#-nintendo-2ds) |
+| 🛒 **[Wallapop Shop (4.9★)](https://es.wallapop.com/user/letiggerm-98457574)** — 173 buyer reviews | [Nintendo Switch / Lite / 2](https://github.com/TiggerElPro/Repairs#-nintendo-switch--lite--2) · [Controllers &amp; Parts](https://github.com/TiggerElPro/Repairs#-controllers--console-parts) |
+| 💻 **[All GitHub Repositories](https://github.com/TiggerElPro?tab=repositories)** | [Other Consoles &amp; Handhelds](https://github.com/TiggerElPro/Repairs#-other-consoles--handhelds) · [Smartphones](https://github.com/TiggerElPro/Repairs#-smartphones) |
+| ⭐ **[Starred Repositories](https://github.com/TiggerElPro?tab=stars)** | [PC &amp; Hardware](https://github.com/TiggerElPro/Repairs#-pc--hardware) · [Wearables &amp; Other Electronics](https://github.com/TiggerElPro/Repairs#-wearables--other-electronics) |
+
+</details>
