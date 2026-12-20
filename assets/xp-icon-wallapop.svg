@@ -1,34 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="720 390 240 110" width="240" height="110" font-family="Tahoma, 'Segoe UI', Verdana, sans-serif">
   <defs>
-    <!-- Bliss Sky -->
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1966c4"/>
-      <stop offset="48%" stop-color="#4e9ce6"/>
-      <stop offset="82%" stop-color="#9ccdf7"/>
-      <stop offset="100%" stop-color="#cde6fb"/>
-    </linearGradient>
-
-    <!-- Back Hill -->
-    <linearGradient id="hillBack" x1="0.2" y1="0" x2="0.6" y2="1">
-      <stop offset="0%" stop-color="#95d94b"/>
-      <stop offset="45%" stop-color="#69b529"/>
-      <stop offset="100%" stop-color="#3f8518"/>
-    </linearGradient>
-
-    <!-- Front Hill -->
-    <linearGradient id="hillFront" x1="0.3" y1="0" x2="0.5" y2="1">
-      <stop offset="0%" stop-color="#7bc830"/>
-      <stop offset="50%" stop-color="#4ea01d"/>
-      <stop offset="100%" stop-color="#28640e"/>
-    </linearGradient>
-
-    <!-- Cloud soft gradient -->
-    <linearGradient id="cloudGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96"/>
-      <stop offset="75%" stop-color="#f1f7fd" stop-opacity="0.90"/>
-      <stop offset="100%" stop-color="#c9e0f5" stop-opacity="0.65"/>
-    </linearGradient>
-
     <!-- XP Window Title Bar -->
     <linearGradient id="xpTitle" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#0b5ef2"/>
@@ -98,39 +69,17 @@
 
     <!-- Window drop shadow -->
     <filter id="winShadow" x="-8%" y="-8%" width="120%" height="120%">
-      <feDropShadow dx="3" dy="5" stdDeviation="6" flood-color="#0b2447" flood-opacity="0.40"/>
+      <feDropShadow dx="3" dy="5" stdDeviation="6" flood-color="#0b2447" flood-opacity="0.45"/>
     </filter>
 
     <!-- Text shadow for desktop icons -->
     <filter id="iconTextShadow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="1" dy="1" stdDeviation="1.3" flood-color="#0d2a0d" flood-opacity="0.95"/>
+      <feDropShadow dx="1" dy="1" stdDeviation="1.4" flood-color="#081f08" flood-opacity="0.98"/>
     </filter>
   </defs>
 
-  <!-- Sky Background -->
-  <rect x="0" y="0" width="1200" height="500" fill="url(#sky)"/>
-
-  <!-- Soft Bliss Clouds -->
-  <g fill="url(#cloudGrad)">
-    <ellipse cx="145" cy="92" rx="108" ry="24"/>
-    <ellipse cx="115" cy="78" rx="56" ry="24"/>
-    <ellipse cx="170" cy="72" rx="64" ry="28"/>
-    <ellipse cx="220" cy="86" rx="48" ry="18"/>
-    <ellipse cx="520" cy="68" rx="95" ry="17" opacity="0.72"/>
-    <ellipse cx="495" cy="56" rx="45" ry="15" opacity="0.75"/>
-    <ellipse cx="555" cy="58" rx="52" ry="17" opacity="0.75"/>
-    <ellipse cx="1010" cy="108" rx="140" ry="28"/>
-    <ellipse cx="950" cy="90" rx="68" ry="26"/>
-    <ellipse cx="1025" cy="82" rx="80" ry="30"/>
-    <ellipse cx="1100" cy="96" rx="60" ry="22"/>
-    <ellipse cx="340" cy="185" rx="115" ry="14" opacity="0.42"/>
-    <ellipse cx="860" cy="195" rx="130" ry="14" opacity="0.38"/>
-  </g>
-
-  <!-- Bliss Rolling Hills -->
-  <path d="M0,310 C200,248 400,220 620,268 C820,312 1010,238 1200,275 L1200,500 L0,500 Z" fill="url(#hillBack)"/>
-  <path d="M0,310 C200,248 400,220 620,268 C820,312 1010,238 1200,275 L1200,295 C1010,258 820,330 620,286 C400,238 200,266 0,328 Z" fill="#a8e858" opacity="0.35"/>
-  <path d="M0,392 C230,342 460,348 680,392 C900,432 1060,360 1200,374 L1200,500 L0,500 Z" fill="url(#hillFront)"/>
+  <!-- Authentic Windows XP Bliss Background Slice -->
+  <image x="720" y="390" width="240" height="110" preserveAspectRatio="none" href="data:image/jpeg;base64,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" />
 
   <!-- Main Windows XP Luna Blue Explorer Window -->
   <g transform="translate(48, 22)" filter="url(#winShadow)">
@@ -173,7 +122,7 @@
     <!-- Main White Content Area -->
     <rect x="12" y="96" width="1080" height="214" fill="#ffffff" stroke="#7f9db9" stroke-width="1.4"/>
 
-    <!-- Left Sidebar (x = 12..252 inside window => global 60..300) -->
+    <!-- Left Sidebar -->
     <rect x="12" y="96" width="240" height="214" fill="#d6dff7"/>
     <line x1="252" y1="96" x2="252" y2="310" stroke="#9db2e6" stroke-width="1"/>
 
@@ -197,7 +146,7 @@
       <text x="12" y="74" font-size="11" fill="#475569">Python · TypeScript · Hardware</text>
     </g>
 
-    <!-- Center Content (global x=312..888 => local x=264..840) -->
+    <!-- Center Content -->
     <g transform="translate(278, 112)">
       <text x="0" y="24" font-size="25" font-weight="bold" fill="#003399">Welcome to TiggerElPro</text>
       <line x1="0" y1="35" x2="546" y2="35" stroke="#3c8ef5" stroke-width="2"/>
@@ -218,14 +167,13 @@
         <text x="202" y="45" font-size="12" fill="#334155">Categories</text>
         <text x="202" y="59" font-size="10.5" fill="#64748b">DS → Switch, phones, PC</text>
 
-        <rect x="376" y="0" width="170" height="66" rx="4" fill="#f5f8ff" stroke="#003c74" stroke-width="1.4"/>
-        <rect x="376" y="0" width="170" height="66" rx="4" fill="url(#xpPush)"/>
+        <rect x="376" y="0" width="170" height="66" rx="4" fill="url(#xpPush)" stroke="#003c74" stroke-width="1.4"/>
         <text x="461" y="31" font-size="14" font-weight="bold" fill="#003399" text-anchor="middle">Explore Repairs ▸</text>
         <text x="461" y="49" font-size="11" fill="#475569" text-anchor="middle">Click to open repo</text>
       </g>
     </g>
 
-    <!-- Right Content Panel (global x=888..1200 => local x=840..1152) -->
+    <!-- Right Content Panel -->
     <line x1="846" y1="112" x2="846" y2="294" stroke="#e2e8f0" stroke-width="1"/>
     <g transform="translate(866, 114)">
       <rect x="0" y="0" width="206" height="178" rx="6" fill="#f8fbff" stroke="#b5c9f0" stroke-width="1.2"/>
@@ -259,7 +207,7 @@
       <rect x="-8" y="34" width="16" height="6" fill="#94a3b8" stroke="#1e293b" stroke-width="1.2"/>
       <rect x="-15" y="40" width="30" height="5" rx="1.5" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.2"/>
       <text x="0" y="64" font-weight="bold">My Computer</text>
-      <text x="0" y="79" font-size="10.5" fill="#e2f2ff">All Repositories</text>
+      <text x="0" y="79" font-size="10.5" fill="#f1f7ff">All Repositories</text>
     </g>
 
     <!-- Col 2 (cx=360): Repairs -->
@@ -270,7 +218,7 @@
       <circle cx="-5.5" cy="29.5" r="2" fill="#38bdf8"/>
       <circle cx="5.5" cy="29.5" r="2" fill="#f43f5e"/>
       <text x="0" y="64" font-weight="bold">Repairs</text>
-      <text x="0" y="79" font-size="10.5" fill="#e2f2ff">60 Consoles &amp; Gear</text>
+      <text x="0" y="79" font-size="10.5" fill="#f1f7ff">60 Consoles &amp; Gear</text>
     </g>
 
     <!-- Col 3 (cx=600): f1-quotes-api -->
@@ -281,7 +229,7 @@
       <line x1="-12" y1="26" x2="8" y2="26" stroke="#64748b" stroke-width="2"/>
       <line x1="-12" y1="33" x2="10" y2="33" stroke="#64748b" stroke-width="2"/>
       <text x="0" y="64" font-weight="bold">f1-quotes-api</text>
-      <text x="0" y="79" font-size="10.5" fill="#e2f2ff">TypeScript API</text>
+      <text x="0" y="79" font-size="10.5" fill="#f1f7ff">TypeScript API</text>
     </g>
 
     <!-- Col 4 (cx=840): Wallapop -->
@@ -289,14 +237,14 @@
       <circle cx="0" cy="22" r="22" fill="#3dd2ba" stroke="#015354" stroke-width="2.2"/>
       <text x="0" y="30" font-size="23" font-weight="bold" fill="#015354">w</text>
       <text x="0" y="64" font-weight="bold">Wallapop</text>
-      <text x="0" y="79" font-size="10.5" fill="#e2f2ff">4.9 ★ · 173 Reviews</text>
+      <text x="0" y="79" font-size="10.5" fill="#f1f7ff">4.9 ★ · 173 Reviews</text>
     </g>
 
     <!-- Col 5 (cx=1080): GitHub Stars -->
     <g transform="translate(1080, 412)">
       <polygon points="0,2 6.8,15.8 22,18 11,28.8 13.6,44 0,36.8 -13.6,44 -11,28.8 -22,18 -6.8,15.8" fill="#fde047" stroke="#854d0e" stroke-width="2" stroke-linejoin="round"/>
       <text x="0" y="64" font-weight="bold">Favorites</text>
-      <text x="0" y="79" font-size="10.5" fill="#e2f2ff">Starred Repos</text>
+      <text x="0" y="79" font-size="10.5" fill="#f1f7ff">Starred Repos</text>
     </g>
   </g>
 
@@ -341,6 +289,6 @@
     <path d="M1074,17 L1079,17 L1083,13 L1083,31 L1079,27 L1074,27 Z" fill="#e2e8f0"/>
     <path d="M1086,18 Q1089,22 1086,26" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
     <rect x="1097" y="15" width="14" height="11" rx="1" fill="#38bdf8" stroke="#e2e8f0" stroke-width="1.2"/>
-    <text x="1186" y="27" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="end">5:03 PM</text>
+    <text x="1186" y="27" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="end">5:07 PM</text>
   </g>
 </svg>
